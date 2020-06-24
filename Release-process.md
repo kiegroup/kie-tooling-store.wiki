@@ -9,3 +9,4 @@
 1. Open the Jenkins dashboard and find the `vscode-business-automation-tooling` job
 1. Click on "Run with parameters" and type {version} on the Version text input
 1. Run the job 
+1. Manually upload Kogito Bundle to the VS Code marketplace (https://marketplace.visualstudio.com/manage/publishers)
