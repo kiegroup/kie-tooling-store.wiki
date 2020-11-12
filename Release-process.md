@@ -1,6 +1,7 @@
 1. Make sure your `master` branch is updated
 1. `git checkout -b {version}-prerelease`
 1. `yarn update-version-to {version}` 
+1. Update the `pom.xml` file in `kie-bc-editors-unpacked` with the correct editors version.
 1. Update `CHANGELOG.md` files for the VS Code extensions
 1. `git commit -am "Release {version}"`
 1. `git push origin {version}-prerelease` <- ⚠️ This will trigger a GitHub Action
