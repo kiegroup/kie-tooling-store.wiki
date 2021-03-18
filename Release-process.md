@@ -8,8 +8,10 @@
 1. `git push origin {version}-prerelease` <- ⚠️ This will trigger a GitHub Action
 1. Run the tests for VS Code on the sanity check spreadsheet
 1. Open the draft release created by the GitHub action, change the target branch and click on 'Publish'
-1. Open the Jenkins dashboard and find the `vscode-business-automation-tooling` job
-1. Click on "Run with parameters" and type {version} on the Version text input
-1. Run the job 
-1. Manually upload Kogito Bundle to the VS Code marketplace (https://marketplace.visualstudio.com/manage/publishers)
+1. Open the Jenkins dashboard and find the `vscode-business-automation-tooling-build` job
+1. Click on "Build with parameters" and type {version} on the VERSION text input
+1. Click on "Build"
+1. Open the "Console output" by clicking on the number of the build (e.g. `#1`) then click on "Console Output"
+1. Wait for a confirmation message to appear
+1. Click on "Proceed"
 1. Open a PR from `{version}-prerelease` to `master`
