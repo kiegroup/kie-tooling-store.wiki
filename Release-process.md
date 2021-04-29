@@ -2,7 +2,7 @@
 1. `git checkout -b {version}-prerelease`
 1. `yarn update-version-to {version}` 
 1. Update all `package.json` files with the correct dependency versions for kogito-tooling packages.
-1. Update the `pom.xml` file in `kie-bc-editors-unpacked` with the correct editors version.
+1. Update the `package.json` files with the correct editors version.
 1. Update `CHANGELOG.md` files for the VS Code extensions
 1. `git commit -am "Release {version}"`
 1. `git push origin {version}-prerelease` <- ⚠️ This will trigger a GitHub Action
